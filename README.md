@@ -11,5 +11,5 @@ You can also just download or edit a fully unlocked, or a completely empty, save
 
 Download your edited saves as a zip, or automatically edit them via a generated shell command.
 
-Try it out at https://dannyhand.us/sts/
+Try it out at [dannyhand.us/sts](https://dannyhand.us/sts/)
 
