@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Four fanned cards behind an open padlock">
+  <!-- Full-bleed square. The art stays inside the centre circle, so round masks don't clip it. -->
+  <rect id="bg" width="512" height="512" fill="#2a2019"/>
+  <g id="art" transform="translate(256 262) scale(.92) translate(-256 -279)" stroke="#14110f" stroke-linejoin="round">
+    <!-- One card per character: Ironclad, Silent, Defect, Watcher -->
+    <g id="cards" stroke-width="10">
+      <g transform="rotate(-33 256 408)"><rect x="196" y="118" width="120" height="180" rx="16" fill="#d9534f"/><rect x="213" y="135" width="86" height="146" rx="7" fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="6"/></g>
+      <g transform="rotate(-11 256 408)"><rect x="196" y="118" width="120" height="180" rx="16" fill="#6fbf73"/><rect x="213" y="135" width="86" height="146" rx="7" fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="6"/></g>
+      <g transform="rotate(11 256 408)"><rect x="196" y="118" width="120" height="180" rx="16" fill="#5aa9e6"/><rect x="213" y="135" width="86" height="146" rx="7" fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="6"/></g>
+      <g transform="rotate(33 256 408)"><rect x="196" y="118" width="120" height="180" rx="16" fill="#b07fd6"/><rect x="213" y="135" width="86" height="146" rx="7" fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="6"/></g>
+    </g>
+    <!-- End of cards -->
+    <!-- Open shackle: a dark outline under the light metal -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M308 300V218a52 52 0 0 0-104 0v22" stroke-width="50"/>
+      <path d="M308 300V218a52 52 0 0 0-104 0v22" stroke="#f3e9dc" stroke-width="28"/>
+    </g>
+    <!-- Lock body -->
+    <rect x="160" y="282" width="192" height="150" rx="26" fill="#e0a23a" stroke-width="12"/>
+    <path d="M182 300h148" stroke="#f6cf82" stroke-width="10" stroke-linecap="round"/>
+    <path d="M256 326a22 22 0 0 1 11 41l7 35h-36l7-35a22 22 0 0 1 11-41z" fill="#14110f" stroke="none"/>
+  </g>
+</svg>
