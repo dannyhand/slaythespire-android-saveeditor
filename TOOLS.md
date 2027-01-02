@@ -10,3 +10,7 @@ python3 tools/make-icons.py
 ```
 
 It writes `favicon.svg`, `favicon.ico`, the PNGs in `icons/` and the cards in `img/`. The card text looks best with the Inter font installed.
+
+## tools/claude/screenshots.py
+
+Takes the README's three phone screenshots and saves them in `screenshots/`. Run it after changing how the editor looks: `python3 tools/claude/screenshots.py`
